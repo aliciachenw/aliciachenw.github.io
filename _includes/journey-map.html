@@ -1,0 +1,235 @@
+<!--
+  Journey map: a little red panda travels between the places I have lived / studied.
+  Map: Natural Earth land (world-atlas 110m), Mercator centred on the Pacific,
+  pre-projected into an 800x360 viewBox. City x/y below are in that same viewBox.
+  To change the route or the text, edit JOURNEY_STOPS / JOURNEY_LEGS / FINAL in the script below.
+-->
+<figure class="journey" aria-label="Map of my journey: Guangzhou, Beijing, Los Angeles, Beijing, Pittsburgh, Vancouver, Sunnyvale and back to Vancouver">
+  <div class="jr-map" title="Click to replay">
+    <svg viewBox="0 0 800 360" aria-hidden="true" focusable="false">
+      <rect class="jr-sea" x="0" y="0" width="800" height="360"/>
+      <path class="jr-land" d="M115,370L113,370L112,368L116,368L117,369L117,369L116,370L115,370ZM130,370L128,369L125,369L122,369L120,369L121,366L125,366L130,367L130,367L131,370L130,370ZM217,370L216,369L214,367L211,366L212,365L214,366L215,367L217,368L219,370L219,370L217,370ZM144,370L143,369L142,370L139,370L139,370L139,368L136,366L140,365L143,365L143,364L137,364L135,362L132,361L130,359L135,358L138,357L144,358L145,360L145,360L146,366L150,369L153,364L158,362L161,362L165,363L168,365L172,365L179,368L185,370L144,370ZM92,370L92,370L92,366L89,367L89,370L86,370L86,370L86,369L84,369L83,366L85,364L85,361L87,354L88,353L92,350L95,351L100,352L104,351L108,349L109,349L109,349L106,353L103,354L99,353L92,354L89,354L88,357L92,361L94,359L101,358L101,359L99,359L98,361L94,363L98,368L97,369L98,370L92,370ZM123,351L123,354L120,354L120,356L122,358L120,359L119,356L118,351L118,348L120,346L120,349L122,349ZM17,370L17,370L14,366L12,363L9,358L5,354L4,351L2,348L-1,345L-3,342L-6,340L-10,336L-10,333L-10,333L-8,333L-2,334L1,338L5,341L7,342L11,347L15,347L18,349L20,353L23,355L22,358L24,359L25,359L26,362L28,364L30,365L32,367L32,370L17,370ZM72,370L72,370L71,370L66,370L66,370L66,369L63,369L61,368L56,369L55,367L52,367L49,367L48,361L46,360L44,357L44,353L44,350L47,347L50,348L53,348L53,344L55,344L60,343L63,340L65,337L66,335L70,333L73,330L75,327L77,327L79,329L79,331L81,332L85,333L84,335L82,335L82,337L80,339L77,342L80,346L79,348L79,348L84,351L79,352L78,355L78,358L74,361L74,365L73,370L72,370ZM114,321L114,324L114,326L113,330L111,326L109,328L111,331L110,333L105,330L104,327L105,326L102,324L101,325L99,325L96,327L96,326L97,323L100,322L102,320L103,322L106,321L107,319L110,319L110,316L113,318L113,320ZM804,314L801,315L800,315L801,313L801,312L804,311L804,311ZM104,314L102,315L101,318L100,319L98,316L98,315L99,314L100,311L102,311L101,314L104,310ZM82,318L77,322L79,319L82,316L84,313L86,309L87,313L84,315ZM96,307L98,308L100,308L100,310L99,312L96,313L96,311L96,309ZM110,306L111,311L108,310L108,311L109,313L107,314L107,311L106,311L105,309L108,309L108,308L105,304L109,305ZM94,302L93,306L91,304L89,301L93,301ZM93,280L96,281L97,280L97,281L97,283L98,286L97,289L95,291L94,294L95,297L97,298L99,297L104,299L103,302L105,303L104,305L101,303L100,300L99,302L96,299L93,300L91,299L91,297L92,296L91,295L90,297L88,295L88,293L88,289L89,290L90,284L91,280ZM786,281L785,282L782,282L779,282L779,280L780,280L783,280L785,280ZM740,282L739,283L737,282L735,281L735,280L737,280L738,280L740,280L743,281L743,282ZM758,274L761,275L762,274L765,274L767,275L768,275L769,276L771,276L771,278L773,278L775,279L773,281L771,280L770,280L768,280L767,281L766,281L765,280L764,281L762,284L761,283L761,282L759,281L757,281L754,281L752,282L750,280L751,279L754,280L757,280L759,279L757,277L757,276L754,275L755,274ZM49,279L46,281L43,280L43,276L44,274L49,273L51,273L52,275L50,277ZM426,277L425,278L424,277L424,276L424,275L424,274L425,274L424,273L425,272L425,272L426,273L427,273L428,274L429,276L429,276L427,277ZM424,271L422,271L422,270L421,270L421,269L422,269L423,269L424,270ZM421,268L421,269L419,269L419,268ZM417,268L417,268L417,268L415,268L415,267L415,267L416,266L416,266ZM411,265L410,265L409,265L409,264L410,264L411,264ZM729,262L731,263L735,263L736,264L739,266L742,268L743,268L746,269L745,270L748,270L751,272L751,273L748,274L745,274L743,274L737,274L740,272L738,271L735,270L734,269L733,267L731,267L727,266L726,265L721,264L719,263L721,262L717,262L714,264L712,264L712,265L710,266L708,265L710,264L711,262L713,261L715,261L718,260L719,260L722,260L726,260ZM738,257L737,257L736,255L734,254L735,251L736,251L738,255ZM93,261L91,265L89,261L88,258L91,254L94,250L96,252L95,254ZM737,245L732,245L732,244L734,243L737,244ZM740,245L739,248L739,247L739,245L737,243L737,243ZM147,210L147,211L145,214L143,213L141,214L140,217L137,215L137,213L140,210L142,211L144,209ZM172,195L170,199L171,201L169,205L164,207L157,207L151,213L148,211L148,207L141,209L137,211L132,211L136,214L133,222L131,224L129,223L130,218L127,217L126,214L129,212L132,209L136,207L138,203L146,202L151,203L155,194L158,196L163,191L166,189L168,183L168,177L169,174L173,173L176,180L176,184L172,190ZM184,158L186,159L189,157L190,163L184,164L181,170L174,166L172,172L168,172L167,167L169,162L174,162L175,154L176,150L181,156ZM793,144L796,145L800,145L798,147L797,148L791,145L790,143L792,141ZM801,129L799,129L794,127L790,124L791,124L797,125L801,128ZM554,133L552,133L545,131L544,129L541,126L540,125L536,123L534,120L535,119L539,120L541,121L545,122L546,124L548,127L552,129ZM517,97L521,97L520,104L523,110L522,110L519,107L518,104L516,101L515,98L515,96ZM183,119L187,130L181,128L178,136L182,143L182,147L179,143L176,148L176,143L176,137L176,130L177,126L177,117L174,111L175,102L178,99L177,96L179,95L180,99L181,106L181,112ZM436,75L432,78L430,76L429,73L433,70L435,69L438,70L439,72ZM386,54L383,55L381,54L378,52L382,50L385,51ZM731,35L729,40L728,39L727,37L727,36L728,33L730,34ZM720,31L716,35L713,35L712,33L715,29L720,29ZM361,21L364,23L366,22L369,24L373,25L373,26L370,28L367,26L365,25L362,25L361,24ZM707,4L708,8L710,6L712,9L717,12L721,15L722,19L725,19L728,22L724,24L718,22L716,18L712,23L706,28L705,22L699,23L703,19L703,12L704,3ZM348,-10L348,-6L351,-3L350,-10L353,-10L353,-10L361,-9L368,0L364,5L358,6L358,15L356,17L352,17L349,13L344,11L343,6L339,5L335,6L332,3L333,-1L328,1L330,6L328,10L328,10L323,14L318,14L321,18L324,26L325,28L326,32L325,34L317,32L306,39L303,40L297,46L291,51L289,54L284,49L273,55L271,52L268,55L262,54L261,60L256,67L256,70L261,72L260,82L257,83L255,89L256,92L249,95L248,103L242,104L241,111L235,117L234,113L232,103L230,88L232,78L235,74L235,70L241,68L249,59L255,51L263,44L266,32L261,33L259,40L248,49L245,39L235,42L225,55L228,60L219,62L213,63L213,57L207,56L202,60L190,59L177,61L164,76L149,92L155,93L157,98L161,99L163,96L168,96L173,104L174,109L170,116L170,123L168,133L162,142L161,146L155,152L150,159L147,162L142,165L140,165L137,163L132,167L131,168L130,168L128,170L127,172L127,176L125,177L124,178L123,179L120,180L118,182L118,184L118,184L119,185L121,187L125,193L126,197L126,202L124,205L121,206L118,208L114,208L113,206L114,202L112,197L115,196L113,192L111,191L110,192L109,192L109,191L108,191L107,190L108,188L109,187L109,186L110,183L109,183L107,182L105,181L99,182L97,185L92,186L94,184L94,182L97,178L95,175L91,177L87,181L84,184L80,184L78,187L80,190L84,191L84,193L87,195L91,191L95,193L97,193L98,196L92,197L91,200L87,202L85,206L89,209L90,213L93,218L96,221L96,225L93,226L94,229L96,230L96,234L95,237L93,238L90,243L86,248L83,254L77,258L72,261L67,262L65,264L63,262L61,265L55,267L51,267L50,272L48,272L47,269L47,267L42,266L40,267L35,270L32,274L31,277L34,282L37,287L41,290L44,293L45,301L45,308L41,311L37,313L34,317L29,321L27,318L28,315L25,313L22,312L20,310L18,306L15,304L11,304L12,301L8,301L8,305L6,311L5,315L5,318L7,318L9,322L10,325L12,328L14,328L17,330L17,331L20,333L22,336L22,338L21,340L22,342L22,344L23,345L25,349L25,350L22,350L18,347L14,344L13,342L11,339L10,336L9,334L9,331L8,329L7,328L6,326L4,323L2,321L1,324L1,322L1,319L2,315L2,312L3,309L2,307L2,302L0,300L-1,295L-2,290L-3,286L-6,288L-10,291L-10,-10ZM721,-10L715,-4L709,-2L705,-5L704,-0L700,8L699,12L694,18L688,19L685,23L685,28L680,30L675,37L671,46L669,52L669,62L675,63L677,70L679,76L684,74L692,77L696,80L699,84L704,85L708,88L715,89L719,90L718,96L719,102L722,110L728,116L731,114L734,107L732,96L729,93L735,90L740,85L742,80L742,75L739,68L734,63L739,54L737,47L736,34L738,32L745,34L749,35L753,33L756,36L761,41L763,44L770,45L770,51L771,61L775,63L777,67L783,63L787,54L790,51L793,58L798,68L802,76L801,81L806,85L810,89L810,89L810,120L810,120L808,122L801,123L793,122L787,122L782,122L779,126L774,129L768,137L764,143L767,142L773,134L782,129L788,128L791,131L788,135L789,142L790,146L795,149L802,148L806,142L806,146L809,148L804,152L795,155L791,157L787,161L784,161L783,156L790,151L784,152L779,152L780,154L776,157L772,159L768,160L765,164L765,165L765,168L766,171L768,171L767,169L768,170L768,172L765,172L764,172L761,173L759,174L756,174L753,175L759,174L760,175L755,177L752,177L752,176L751,178L752,178L751,182L748,186L748,184L747,184L746,183L747,186L748,187L748,188L746,190L744,194L744,194L745,191L743,189L743,185L742,187L743,190L740,189L743,191L743,196L744,196L745,198L745,203L743,206L738,208L736,211L734,211L732,213L731,214L727,217L725,220L723,222L722,226L723,229L724,233L726,236L726,238L728,243L728,246L727,248L726,251L725,251L723,251L723,249L721,248L719,244L717,241L717,239L717,236L716,233L713,229L712,229L708,231L707,231L705,228L702,227L698,228L694,227L691,228L690,228L690,230L690,232L691,232L690,233L689,232L687,233L684,233L681,231L678,231L675,230L673,231L669,232L666,235L662,237L659,239L659,241L658,244L659,246L659,248L659,248L659,248L658,252L657,255L657,261L657,263L657,265L658,267L659,271L662,274L663,276L664,278L669,280L670,281L674,280L677,280L680,279L682,278L685,276L686,274L686,270L687,269L690,268L694,267L697,267L700,267L701,268L701,270L698,272L698,275L698,276L698,277L697,281L696,280L695,280L695,280L696,280L696,282L695,283L695,284L695,286L695,286L695,288L694,289L693,289L692,291L694,291L694,291L695,291L696,292L696,291L698,291L698,291L699,291L700,291L702,291L704,291L704,290L705,290L706,291L707,291L708,290L710,291L711,291L712,292L713,293L714,293L715,294L715,295L715,296L715,297L714,299L714,300L714,302L714,303L714,305L713,305L713,307L713,308L713,309L713,310L713,311L714,313L716,315L718,317L719,318L719,319L721,319L721,319L722,320L724,320L726,318L728,318L730,316L732,317L732,317L734,317L736,318L737,319L739,320L741,320L744,318L745,317L745,316L746,312L748,310L751,310L751,310L754,310L757,308L759,307L761,305L762,305L763,306L763,308L763,309L760,309L762,311L761,313L760,315L761,319L763,318L764,315L763,314L762,311L767,309L767,307L768,306L770,309L772,309L775,311L775,313L779,313L783,312L785,314L788,315L791,313L791,312L796,312L800,312L797,313L798,315L802,315L805,317L805,321L807,321L809,322L810,322L810,370L725,370L727,369L729,366L728,364L727,366L724,364L725,363L724,359L726,359L726,356L728,354L728,352L730,351L733,350L732,348L734,348L733,346L734,345L736,344L738,342L739,340L738,339L739,336L738,333L739,332L738,328L736,326L735,325L734,323L735,322L734,321L734,320L732,319L730,319L729,321L727,322L726,322L726,323L728,325L727,325L726,326L724,326L724,324L723,324L722,324L721,323L719,322L718,322L717,322L717,323L716,322L714,321L713,320L714,320L713,319L712,318L711,317L709,316L709,315L708,315L708,316L708,317L707,316L705,315L705,314L705,313L705,312L704,311L705,310L704,309L702,308L701,306L699,305L697,303L698,302L698,303L699,303L698,301L697,301L696,302L694,302L693,302L691,301L689,300L688,300L686,299L683,299L681,298L679,296L675,292L672,290L669,289L667,290L664,291L662,292L659,291L656,290L652,288L649,287L645,285L641,283L640,282L638,282L634,281L632,279L628,276L626,274L625,272L626,271L626,270L627,269L627,267L626,265L625,264L624,261L620,257L616,254L614,251L611,249L610,248L611,245L609,244L606,242L605,239L603,239L601,236L599,234L599,233L597,229L595,226L595,224L593,222L591,222L589,221L588,223L589,225L589,228L591,230L594,234L594,235L595,235L595,236L596,236L597,239L598,240L599,242L602,244L603,249L604,250L605,253L605,255L607,255L609,257L610,259L610,260L609,261L608,261L607,259L604,256L601,254L599,253L599,250L599,247L597,246L594,244L594,244L593,243L590,242L588,240L588,239L590,240L591,238L591,236L588,233L586,231L584,228L583,225L581,222L579,217L579,215L576,212L574,212L574,210L572,210L570,209L567,208L566,207L565,205L561,200L558,193L558,192L556,190L553,186L553,181L550,179L551,174L551,170L550,165L551,160L552,150L552,142L550,137L549,135L550,133L556,135L558,141L559,139L558,135L557,130L556,130L548,124L545,121L538,118L536,113L537,109L531,106L531,100L526,95L526,92L524,89L520,87L519,81L514,75L512,68L508,67L501,67L497,65L489,57L485,55L478,53L472,53L464,50L460,46L455,48L456,53L454,54L449,56L446,58L441,60L441,55L442,47L447,45L446,43L440,47L438,53L432,58L435,62L431,68L427,71L423,73L422,76L416,80L414,84L410,87L407,86L403,88L399,90L396,93L389,95L388,94L393,90L397,88L401,84L406,83L408,80L413,76L414,75L417,72L418,66L420,62L415,64L414,63L412,66L409,62L408,64L407,61L403,64L400,64L400,59L401,56L398,53L393,55L389,51L387,49L387,45L384,41L385,36L388,31L390,27L393,26L396,28L399,23L402,24L405,21L404,17L402,15L405,12L402,12L398,14L397,16L394,14L388,15L382,13L381,9L376,3L381,-1L390,-6L393,-6L393,-1L401,-1L398,-7L394,-10L721,-10ZM794,-10L794,-9L801,-8L799,-1L792,10L787,6L781,-4L776,-2L775,3L780,9L785,13L787,16L789,25L788,31L783,29L773,21L779,29L783,34L783,37L772,34L764,29L759,25L760,22L754,17L749,13L749,16L737,17L734,14L736,7L744,7L752,5L751,2L752,-3L756,-10L794,-10Z"/>
+      <g id="jr-legs"></g>
+      <g id="jr-stops"></g>
+      <g id="jr-panda" class="jr-panda">
+        <g id="jr-bob"><g transform="scale(1.35)">
+          <ellipse cx="0" cy="0.5" rx="9" ry="1.6" fill="#000" opacity=".12"/>
+          <!-- bushy ringed tail (sways while walking) -->
+          <g id="jr-tail">
+            <path d="M-8,-10 Q-16,-9 -19.5,-17.5" class="jr-tail"/>
+            <path d="M-8,-10 Q-16,-9 -19.5,-17.5" class="jr-tail rings"/>
+          </g>
+          <!-- far legs -->
+          <path id="jr-lf2" d="M5,-6 L5,0" class="jr-limb far"/>
+          <path id="jr-lb2" d="M-5,-6 L-5,0" class="jr-limb far"/>
+          <!-- body: rusty back, dark belly -->
+          <ellipse cx="0" cy="-9" rx="9.5" ry="6.5" class="jr-fur"/>
+          <path d="M-8.5,-6.5 Q0,-1.5 8.5,-6.5 Q0,-4.5 -8.5,-6.5 Z" class="jr-dark"/>
+          <!-- near legs -->
+          <path id="jr-lf1" d="M5,-6 L5,0" class="jr-limb"/>
+          <path id="jr-lb1" d="M-5,-6 L-5,0" class="jr-limb"/>
+          <!-- head -->
+          <circle cx="4.2" cy="-23.4" r="2.6" class="jr-cream"/>
+          <circle cx="12.6" cy="-22.6" r="2.6" class="jr-cream"/>
+          <circle cx="4.4" cy="-23.1" r="1.4" class="jr-dark"/>
+          <circle cx="12.4" cy="-22.3" r="1.4" class="jr-dark"/>
+          <circle cx="8.6" cy="-18" r="6.3" class="jr-fur"/>
+          <ellipse cx="11.6" cy="-15.9" rx="3.4" ry="2.5" class="jr-cream"/>
+          <ellipse cx="6.2" cy="-15.6" rx="1.8" ry="1.4" class="jr-cream"/>
+          <ellipse cx="10.3" cy="-21.6" rx="1.7" ry="1" class="jr-cream"/>
+          <path d="M10.8,-18.2 Q10.4,-16.2 8.6,-14.3" class="jr-tear"/>
+          <circle cx="10.8" cy="-18.9" r="1.05" fill="#1a0f0a"/>
+          <circle cx="11.1" cy="-19.2" r="0.35" fill="#fff"/>
+          <ellipse cx="14.5" cy="-16.5" rx="0.95" ry="0.75" fill="#1a0f0a"/>
+        </g></g>
+      </g>
+    </svg>
+    <div class="jr-caption" aria-hidden="true"><span id="jr-now"></span><small id="jr-what"></small></div>
+    <span class="jr-replay" aria-hidden="true">&#8635; Replay</span>
+  </div>
+  <ol class="jr-steps" id="jr-steps"></ol>
+</figure>
+
+<style>
+.journey { margin: 1.5em 0 1em; }
+.jr-map { position: relative; border-radius: 10px; overflow: hidden; cursor: pointer; border: 1px solid #e3e8ec; }
+.jr-map:focus { outline: 2px solid #52adc8; outline-offset: 2px; }
+.jr-map svg { display: block; width: 100%; height: auto; }
+.jr-sea { fill: #f2f7fa; }
+.jr-land { fill: #dfe6ea; stroke: #fff; stroke-width: .6; }
+.jr-leg { fill: none; stroke: #2f7f9e; stroke-width: 2; stroke-linecap: round; }
+.jr-leg.past { stroke: #9cc3d2; stroke-dasharray: 4 4 !important; stroke-dashoffset: 0 !important; }
+.jr-stop circle { fill: #fff; stroke: #9aa5ab; stroke-width: 1.6; transition: all .3s; }
+.jr-stop text { font-size: 13px; fill: #8a959b; paint-order: stroke; stroke: #f2f7fa; stroke-width: 3px; stroke-linejoin: round; transition: fill .3s; }
+.jr-stop { opacity: 0; transition: opacity .5s; }   /* hidden until first visited */
+.jr-stop.on { opacity: 1; }
+.jr-stop.on circle { fill: #2f7f9e; stroke: #2f7f9e; }
+.jr-stop.on text { fill: #333; font-weight: 600; }
+.jr-fur { fill: #c9572a; stroke: #8a3517; stroke-width: .5; }
+.jr-cream { fill: #fbf3e6; }
+.jr-dark { fill: #3a1d12; }
+.jr-tear { fill: none; stroke: #8a3517; stroke-width: .9; stroke-linecap: round; }
+.jr-tail { fill: none; stroke: #c9572a; stroke-width: 5.6; stroke-linecap: round; }
+.jr-tail.rings { stroke: #7e3014; stroke-dasharray: 2.2 2.4; stroke-dashoffset: -2; stroke-linecap: butt; }
+.jr-limb { stroke: #3a1d12; stroke-width: 3.6; stroke-linecap: round; }
+.jr-limb.far { stroke: #5a2e1d; }
+.jr-caption { position: absolute; left: 12px; bottom: 10px; background: rgba(255,255,255,.9); border-radius: 6px; padding: 4px 10px; line-height: 1.25; pointer-events: none; }
+.jr-caption span { display: block; font-weight: 700; font-size: .9em; color: #333; }
+.jr-caption small { display: block; font-size: .72em; color: #666; }
+.jr-replay { position: absolute; right: 10px; top: 8px; font-size: .7em; color: #7a8288; background: rgba(255,255,255,.85); border-radius: 4px; padding: 2px 7px; opacity: 0; transition: opacity .3s; }
+.jr-map:hover .jr-replay, .journey.done .jr-replay { opacity: 1; }
+.jr-steps { list-style: none; margin: .8em 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: 6px 14px; font-size: .78em; counter-reset: jr; }
+.jr-steps li { color: #9aa5ab; transition: color .3s; padding-left: 1.8em; position: relative; margin: 0; line-height: 1.35; }
+.jr-steps li::before { counter-increment: jr; content: counter(jr); position: absolute; left: 0; top: .1em; width: 1.35em; height: 1.35em; border-radius: 50%; background: #d5dde2; color: #fff; font-size: .85em; text-align: center; line-height: 1.35em; transition: background .3s; }
+.jr-steps li span { display: block; font-size: .92em; }
+.jr-steps li.on { color: #333; }
+.jr-steps li.on::before { background: #2f7f9e; }
+@media (max-width: 600px) { .jr-caption { font-size: .85em; left: 6px; bottom: 6px; } }
+</style>
+
+<script>
+(function () {
+  /* ---- Edit the journey here ---------------------------------------- */
+  // Positions are in the map's 800x360 viewBox (Mercator centred on 172°W).
+  // lx/ly: label offset from the dot, a: label text-anchor.
+  var JOURNEY_STOPS = {
+    gz:  { name: 'Guangzhou',   x: 61,    y: 259.9, lx: 10,  ly: 5,   a: 'start' },
+    bj:  { name: 'Beijing',     x: 73.6,  y: 180.8, lx: 10,  ly: -6,  a: 'start' },
+    la:  { name: 'Los Angeles', x: 575,   y: 210.1, lx: 8,   ly: 17,  a: 'start' },
+    pit: { name: 'Pittsburgh',  x: 728,   y: 177.9, lx: 0,   ly: 20,  a: 'middle' },
+    van: { name: 'Vancouver',   x: 555.5, y: 127.9, lx: -12, ly: 5,   a: 'end' },
+    sv:  { name: 'Sunnyvale',   x: 559.8, y: 193.7, lx: -10, ly: 4,   a: 'end' }
+  };
+  // One entry per leg. bend = how far the curve bows (px). title/note = what is shown while leaving that place.
+  var JOURNEY_LEGS = [
+    { from: 'gz',  to: 'bj',  bend: 14,  title: 'Guangzhou',       note: 'Where it all started' },
+    { from: 'bj',  to: 'la',  bend: 85,  title: 'Beijing',         note: 'B.S., Peking University' },
+    { from: 'la',  to: 'bj',  bend: 40,  title: 'Los Angeles',     note: 'Visiting student, UCLA (2018)' },
+    { from: 'bj',  to: 'pit', bend: 175, title: 'Back to Beijing', note: 'Finishing up at PKU' },
+    { from: 'pit', to: 'van', bend: 40,  title: 'Pittsburgh',      note: 'M.S. Robotics, CMU' },
+    { from: 'van', to: 'sv',  bend: 22,  title: 'Vancouver',       note: 'Ph.D., UBC' },
+    { from: 'sv',  to: 'van', bend: 22,  title: 'Sunnyvale',       note: 'Intern, Intuitive Surgical' }
+  ];
+  var FINAL = { title: 'Vancouver', note: 'Postdoc, Prisman Lab @ VGH' };
+  /* -------------------------------------------------------------------- */
+
+  function init() {
+    var fig = document.querySelector('.journey'); if (!fig) return;
+    var NS = 'http://www.w3.org/2000/svg';
+    var map = fig.querySelector('.jr-map'), gLegs = document.getElementById('jr-legs'),
+        gStops = document.getElementById('jr-stops'), panda = document.getElementById('jr-panda'),
+        bob = document.getElementById('jr-bob'), tail = document.getElementById('jr-tail'), now = document.getElementById('jr-now'),
+        what = document.getElementById('jr-what'), list = document.getElementById('jr-steps'),
+        limbs = ['jr-lf1', 'jr-lb1', 'jr-lf2', 'jr-lb2'].map(function (id) { return document.getElementById(id); }),
+        reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches,
+        run = 0, facing = 1;
+
+    // Stops (dots + labels)
+    var stopEl = {};
+    Object.keys(JOURNEY_STOPS).forEach(function (k) {
+      var s = JOURNEY_STOPS[k], g = document.createElementNS(NS, 'g'),
+          c = document.createElementNS(NS, 'circle'), t = document.createElementNS(NS, 'text');
+      g.setAttribute('class', 'jr-stop');
+      c.setAttribute('cx', s.x); c.setAttribute('cy', s.y); c.setAttribute('r', 5);
+      t.setAttribute('x', s.x + s.lx); t.setAttribute('y', s.y + s.ly); t.setAttribute('text-anchor', s.a);
+      t.textContent = s.name;
+      g.appendChild(c); g.appendChild(t); gStops.appendChild(g); stopEl[k] = g;
+    });
+
+    // Legs: quadratic curves; eastbound bow upwards, westbound bow downwards
+    var legs = JOURNEY_LEGS.map(function (L) {
+      var a = JOURNEY_STOPS[L.from], b = JOURNEY_STOPS[L.to],
+          mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2, dx = b.x - a.x, dy = b.y - a.y,
+          len = Math.sqrt(dx * dx + dy * dy) || 1, s = dx < 0 ? -1 : 1,
+          cx = mx + s * (dy / len) * L.bend, cy = my - s * (dx / len) * L.bend;
+      var p = document.createElementNS(NS, 'path');
+      p.setAttribute('class', 'jr-leg');
+      p.setAttribute('d', 'M' + a.x + ',' + a.y + ' Q' + cx.toFixed(1) + ',' + cy.toFixed(1) + ' ' + b.x + ',' + b.y);
+      gLegs.appendChild(p);
+      var tl = p.getTotalLength(); p.style.strokeDasharray = tl; p.style.strokeDashoffset = tl;
+      return { el: p, len: tl };
+    });
+
+    // Step list under the map
+    var steps = JOURNEY_LEGS.concat([FINAL]).map(function (L) {
+      var li = document.createElement('li'), b = document.createElement('b'), sp = document.createElement('span');
+      b.textContent = L.title; sp.textContent = L.note; li.appendChild(b); li.appendChild(sp);
+      list.appendChild(li); return li;
+    });
+
+    function setPanda(x, y, walkT, hop) {
+      var sw = Math.sin(walkT) * 28;
+      limbs[0].setAttribute('transform', 'rotate(' + sw + ' 5 -6)');
+      limbs[1].setAttribute('transform', 'rotate(' + (-sw) + ' -5 -6)');
+      limbs[2].setAttribute('transform', 'rotate(' + (-sw) + ' 5 -6)');
+      limbs[3].setAttribute('transform', 'rotate(' + sw + ' -5 -6)');
+      tail.setAttribute('transform', 'rotate(' + (Math.sin(walkT * 0.5) * 9).toFixed(1) + ' -8 -10)');
+      bob.setAttribute('transform', 'translate(0,' + (-Math.abs(Math.sin(walkT)) * 2.2 - (hop || 0)).toFixed(2) + ')');
+      panda.setAttribute('transform', 'translate(' + x.toFixed(1) + ',' + y.toFixed(1) + ') scale(' + facing + ',1)');
+    }
+    function placeOn(i, t, walkT, hop) {
+      var p = legs[i].el, L = legs[i].len, a = p.getPointAtLength(t * L), b = p.getPointAtLength(Math.min(L, t * L + 1));
+      if (Math.abs(b.x - a.x) > 0.05) facing = b.x < a.x ? -1 : 1;
+      setPanda(a.x, a.y, walkT, hop);
+    }
+    function caption(i) {
+      var L = i < JOURNEY_LEGS.length ? JOURNEY_LEGS[i] : FINAL;
+      now.textContent = L.title; what.textContent = L.note;
+      steps.forEach(function (s, j) { s.classList.toggle('on', j <= i); });
+    }
+    function reset() {
+      run++; fig.classList.remove('done');
+      legs.forEach(function (l) { l.el.style.strokeDashoffset = l.len; l.el.classList.remove('past'); });
+      Object.keys(stopEl).forEach(function (k) { stopEl[k].classList.remove('on'); });
+      stopEl[JOURNEY_LEGS[0].from].classList.add('on');
+      facing = 1; placeOn(0, 0, 0); caption(0);
+    }
+    function finish() {
+      legs.forEach(function (l) { l.el.style.strokeDashoffset = 0; l.el.classList.add('past'); });
+      Object.keys(stopEl).forEach(function (k) { stopEl[k].classList.add('on'); });
+      placeOn(legs.length - 1, 1, 0); caption(legs.length); fig.classList.add('done');
+    }
+    function hopThenGo(i, id) {          // little happy hop on arrival, then the next leg
+      var t0 = null, dur = 450;
+      function f(ts) {
+        if (id !== run) return; if (t0 === null) t0 = ts;
+        var t = Math.min(1, (ts - t0) / dur);
+        placeOn(i - 1, 1, 0, Math.sin(t * Math.PI) * 6);
+        if (t < 1) requestAnimationFrame(f); else setTimeout(function () { leg(i, id); }, 650);
+      }
+      requestAnimationFrame(f);
+    }
+    function leg(i, id) {
+      if (id !== run) return;
+      if (i >= legs.length) { caption(legs.length); fig.classList.add('done'); return; }
+      var l = legs[i], dur = Math.max(1300, l.len * 6.5), t0 = null;
+      caption(i);
+      function f(ts) {
+        if (id !== run) return; if (t0 === null) t0 = ts;
+        var t = Math.min(1, (ts - t0) / dur), e = t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+        l.el.style.strokeDashoffset = l.len * (1 - e);
+        placeOn(i, e, (ts - t0) / 70);
+        if (t < 1) return requestAnimationFrame(f);
+        l.el.classList.add('past'); stopEl[JOURNEY_LEGS[i].to].classList.add('on');
+        if (i + 1 >= legs.length) caption(legs.length);
+        hopThenGo(i + 1, id);
+      }
+      requestAnimationFrame(f);
+    }
+    function play() { reset(); var id = run; setTimeout(function () { leg(0, id); }, 500); }
+
+    map.setAttribute('role', 'button'); map.setAttribute('tabindex', '0');
+    map.setAttribute('aria-label', 'Replay the journey animation');
+    map.addEventListener('click', play);
+    map.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); play(); } });
+
+    if (reduce) { finish(); return; }
+    reset();
+    if ('IntersectionObserver' in window) {   // start when the map scrolls into view
+      var io = new IntersectionObserver(function (en) { if (en[0].isIntersecting) { io.disconnect(); play(); } }, { threshold: 0.4 });
+      io.observe(map);
+    } else { play(); }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
+</script>

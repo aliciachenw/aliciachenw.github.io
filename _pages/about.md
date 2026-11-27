@@ -14,6 +14,8 @@ My research focuses on ultrasound and surgical guidance systems for transoral ro
 
 I hold an M.S. in Robotics from the [Robotics Institute](https://www.ri.cmu.edu/) at Carnegie Mellon (advised by Dr. [John Galeotti](https://www.ri.cmu.edu/ri-faculty/john-galeotti/)) and a B.S. in Theoretical and Applied Mechanics from [Peking University](http://english.pku.edu.cn/) (advised by Dr. Qining Wang). I've also visited the [Biomechatronics Lab](https://uclabiomechatronics.wordpress.com/) at UCLA under Dr. [Veronica J. Santos](https://samueli.ucla.edu/people/veronica-santos/) (2018), and interned at [Intuitive Surgical](https://www.intuitive.com/) (sensing tools for the Ion platform) and [Prenuvo Inc.](https://www.prenuvo.com/) (AI-based MRI analysis).
 
+{% include journey-map.html %}
+
 You can find my CV [here](https://aliciachenw.github.io/files/CV.pdf).
 
 Outside research, I'm usually running, swimming, at the gym, or in the mountains skiing or hiking.
