@@ -90,8 +90,8 @@
 <script>
 (function () {
   /* ---- Edit the journey here ---------------------------------------- */
-  // Positions are in the map's 800x360 viewBox (Mercator centred on 172°W).
-  // lx/ly: label offset from the dot, a: label text-anchor.
+  /* Positions are in the map's 800x360 viewBox (Mercator centred on 172°W). */
+  /* lx/ly: label offset from the dot, a: label text-anchor. */
   var JOURNEY_STOPS = {
     gz:  { name: 'Guangzhou',   x: 61,    y: 259.9, lx: 10,  ly: 5,   a: 'start' },
     bj:  { name: 'Beijing',     x: 73.6,  y: 180.8, lx: 10,  ly: -6,  a: 'start' },
@@ -100,7 +100,7 @@
     van: { name: 'Vancouver',   x: 555.5, y: 127.9, lx: -12, ly: 5,   a: 'end' },
     sv:  { name: 'Sunnyvale',   x: 559.8, y: 193.7, lx: -10, ly: 4,   a: 'end' }
   };
-  // One entry per leg. bend = how far the curve bows (px). title/note = what is shown while leaving that place.
+  /* One entry per leg. bend = how far the curve bows (px). title/note = what is shown while leaving that place. */
   var JOURNEY_LEGS = [
     { from: 'gz',  to: 'bj',  bend: 14,  title: 'Guangzhou',       note: 'Where it all started' },
     { from: 'bj',  to: 'la',  bend: 85,  title: 'Beijing',         note: 'B.S., Peking University' },
@@ -124,7 +124,7 @@
         reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches,
         run = 0, facing = 1;
 
-    // Stops (dots + labels)
+    /* Stops (dots + labels) */
     var stopEl = {};
     Object.keys(JOURNEY_STOPS).forEach(function (k) {
       var s = JOURNEY_STOPS[k], g = document.createElementNS(NS, 'g'),
@@ -136,7 +136,7 @@
       g.appendChild(c); g.appendChild(t); gStops.appendChild(g); stopEl[k] = g;
     });
 
-    // Legs: quadratic curves; eastbound bow upwards, westbound bow downwards
+    /* Legs: quadratic curves; eastbound bow upwards, westbound bow downwards */
     var legs = JOURNEY_LEGS.map(function (L) {
       var a = JOURNEY_STOPS[L.from], b = JOURNEY_STOPS[L.to],
           mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2, dx = b.x - a.x, dy = b.y - a.y,
@@ -150,7 +150,7 @@
       return { el: p, len: tl };
     });
 
-    // Step list under the map
+    /* Step list under the map */
     var steps = JOURNEY_LEGS.concat([FINAL]).map(function (L) {
       var li = document.createElement('li'), b = document.createElement('b'), sp = document.createElement('span');
       b.textContent = L.title; sp.textContent = L.note; li.appendChild(b); li.appendChild(sp);
@@ -189,7 +189,7 @@
       Object.keys(stopEl).forEach(function (k) { stopEl[k].classList.add('on'); });
       placeOn(legs.length - 1, 1, 0); caption(legs.length); fig.classList.add('done');
     }
-    function hopThenGo(i, id) {          // little happy hop on arrival, then the next leg
+    function hopThenGo(i, id) {          /* little happy hop on arrival, then the next leg */
       var t0 = null, dur = 450;
       function f(ts) {
         if (id !== run) return; if (t0 === null) t0 = ts;
@@ -225,7 +225,7 @@
 
     if (reduce) { finish(); return; }
     reset();
-    if ('IntersectionObserver' in window) {   // start when the map scrolls into view
+    if ('IntersectionObserver' in window) {   /* start when the map scrolls into view */
       var io = new IntersectionObserver(function (en) { if (en[0].isIntersecting) { io.disconnect(); play(); } }, { threshold: 0.4 });
       io.observe(map);
     } else { play(); }
