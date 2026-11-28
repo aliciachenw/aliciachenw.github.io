@@ -125,7 +125,7 @@
   };
   /* Zoom: the world 'van' point grows into the local 'ubc' point, magnified k times. */
   var ZOOM = { from: 'van', to: 'ubc', k: 342 };
-  /* One entry per leg. bend = how far the curve bows (px; negative flips the side). title/note = what is shown while leaving that place. */
+  /* One entry per leg. bend = how far the curve bows (px; negative flips the side). title/note describe the leg's starting place; the next place lights up as the red panda sets off towards it (FINAL is the last place). */
   var JOURNEY_LEGS = [
     { from: 'gz',  to: 'bj',  bend: 12,  title: 'Guangzhou',          note: 'Where it all started' },
     { from: 'bj',  to: 'la',  bend: 60,  title: 'Beijing',            note: 'B.S., Peking University' },
@@ -262,15 +262,15 @@
       if (id !== run) return;
       if (i >= legs.length) { caption(legs.length); fig.classList.add('done'); return; }
       var l = legs[i], dur = Math.max(1300, l.len * 6.5), t0 = null;
-      caption(i);
+      /* light up where the red panda is heading as soon as it sets off */
+      caption(i + 1); stopEl[JOURNEY_LEGS[i].to].classList.add('on');
       function f(ts) {
         if (id !== run) return; if (t0 === null) t0 = ts;
         var t = Math.min(1, (ts - t0) / dur), e = t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
         l.el.style.strokeDashoffset = l.len * (1 - e);
         placeOn(i, e, (ts - t0) / 70);
         if (t < 1) return requestAnimationFrame(f);
-        l.el.classList.add('past'); stopEl[JOURNEY_LEGS[i].to].classList.add('on');
-        if (i + 1 >= legs.length) caption(legs.length);
+        l.el.classList.add('past');
         hopThenGo(i + 1, id);
       }
       requestAnimationFrame(f);
