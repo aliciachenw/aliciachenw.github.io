@@ -221,18 +221,23 @@
       layer.local.setAttribute('opacity', smooth(0.45, 0.85, e));
       return [px, py];
     }
-    function zoomThenGo(i, id) {
+    /* animate the zoom: zoomIn true = world -> Vancouver, false = Vancouver -> world */
+    function zoom(zoomIn, id, then) {
       var t0 = null, dur = 2400;
-      caption(i); stopEl[ZOOM.to].classList.add('on');
       function f(ts) {
         if (id !== run) return; if (t0 === null) t0 = ts;
         var t = Math.min(1, (ts - t0) / dur), e = t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2,
-            p = setZoom(e);
+            p = setZoom(zoomIn ? e : 1 - e);
         setPanda(p[0], p[1], 0, Math.sin(t * Math.PI) * 4);
-        if (t < 1) requestAnimationFrame(f); else setTimeout(function () { leg(i, id); }, 500);
+        if (t < 1) requestAnimationFrame(f); else then();
       }
       requestAnimationFrame(f);
     }
+    function zoomThenGo(i, id) {
+      caption(i); stopEl[ZOOM.to].classList.add('on');
+      zoom(true, id, function () { setTimeout(function () { leg(i, id); }, 500); });
+    }
+    function done() { caption(legs.length); fig.classList.add('done'); }
     function reset() {
       run++; fig.classList.remove('done'); setZoom(0);
       legs.forEach(function (l) { l.el.style.strokeDashoffset = l.len; l.el.classList.remove('past'); });
@@ -240,10 +245,11 @@
       stopEl[JOURNEY_LEGS[0].from].classList.add('on');
       facing = 1; placeOn(0, 0, 0); caption(0);
     }
-    function finish() {   /* reduced motion: show the Vancouver map with everything visited */
+    function finish() {   /* reduced motion: show the whole map with everything visited */
       legs.forEach(function (l) { l.el.style.strokeDashoffset = 0; l.el.classList.add('past'); });
       Object.keys(stopEl).forEach(function (k) { stopEl[k].classList.add('on'); });
-      setZoom(1); placeOn(legs.length - 1, 1, 0); caption(legs.length); fig.classList.add('done');
+      var V = JOURNEY_STOPS[ZOOM.from];
+      setZoom(0); setPanda(V.x, V.y, 0); done();
     }
     function hopThenGo(i, id) {          /* little happy hop on arrival, then the next leg */
       var t0 = null, dur = 450;
@@ -260,7 +266,11 @@
     }
     function leg(i, id) {
       if (id !== run) return;
-      if (i >= legs.length) { caption(legs.length); fig.classList.add('done'); return; }
+      if (i >= legs.length) {   /* journey over: zoom back out to the whole map */
+        caption(legs.length);
+        if (legs[legs.length - 1].map !== 'world') zoom(false, id, done); else done();
+        return;
+      }
       var l = legs[i], dur = Math.max(1300, l.len * 6.5), t0 = null;
       /* light up where the red panda is heading as soon as it sets off */
       caption(i + 1); stopEl[JOURNEY_LEGS[i].to].classList.add('on');
